@@ -1,0 +1,10 @@
+[project]
+name = "nezapomen"
+version = "0.1.0"
+description = "Windows desktop reminder app with system tray, toast notifications, and sound alerts."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
